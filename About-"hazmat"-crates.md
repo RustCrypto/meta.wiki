@@ -1,3 +1,5 @@
+![hazmat](https://img.shields.io/badge/crypto-hazmat%E2%9A%A0%EF%B8%8F-red.svg)
+
 Crates with a "hazmat" badge provide low-level cryptographic functionality which is difficult to use correctly.
 
 These crates are typically building blocks for higher-level constructions, and should come with a recommendation of a safer, higher-level construction to use.
