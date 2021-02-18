@@ -1,10 +1,12 @@
 Below is a list of ideas for [Google Summer of Code 2021](https://summerofcode.withgoogle.com/) projects for students to potentially work on
 
-# Implement a new cryptographic algorithm "crate" (library) in Rust
+# Implement a cryptographic algorithm in Rust
 
 Our project is organized into several families of cryptographic algorithms, and for each of those algorithm families, we maintain a list of algorithms in that family which are presently unimplemented. Students who are interesting in learning about particular families of cryptographic algorithms can pick the one they're interested in most, look at the list of unimplemented algorithms for that family, and select a particular one to work on.
 
 Significant prior background knowledge in Rust and cryptography is *not* a prerequisite. We will be happy to teach you about cryptography and provide resources to learn more, and are also happy to mentor newcomers to the Rust language.
+
+The deliverable for this project will be a brand new Rust cryptography "crate" (i.e. library), written from scratch in pure Rust.
 
 Below is the list of algorithm families students can select from:
 
