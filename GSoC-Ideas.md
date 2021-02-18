@@ -17,4 +17,4 @@ Below is the list of algorithm families students can select from:
 - [Password-Authenticated Key Exchanges](https://github.com/RustCrypto/PAKEs/issues/1)
 - [Password Hashing Functions](https://github.com/RustCrypto/password-hashes/issues/1)
 - [Sponge Functions](https://github.com/RustCrypto/sponges/issues/1)
-- [Stream Ciphers](https://github.com/RustCrypto/stream-ciphers)
+- [Stream Ciphers](https://github.com/RustCrypto/stream-ciphers/issues/219)
