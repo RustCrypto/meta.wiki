@@ -13,7 +13,8 @@ Below is the list of algorithm families students can select from:
 - [Digital Signatures](https://github.com/RustCrypto/signatures/issues/8)
 - [Elliptic Curves](https://github.com/RustCrypto/elliptic-curves/issues/114)
 - [Hash Functions](https://github.com/RustCrypto/hashes/issues/1)
-- [Message A
+- [Message Authentication Codes](https://github.com/RustCrypto/MACs/issues/1)
 - [Password-Authenticated Key Exchanges](https://github.com/RustCrypto/PAKEs/issues/1)
 - [Password Hashing Functions](https://github.com/RustCrypto/password-hashes/issues/1)
+- [Sponge Functions](https://github.com/RustCrypto/sponges/issues/1)
 - [Stream Ciphers](https://github.com/RustCrypto/stream-ciphers)
