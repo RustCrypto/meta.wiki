@@ -20,3 +20,14 @@ Below is the list of algorithm families students can select from:
 - [Password Hashing Functions](https://github.com/RustCrypto/password-hashes/issues/1)
 - [Sponge Functions](https://github.com/RustCrypto/sponges/issues/1)
 - [Stream Ciphers](https://github.com/RustCrypto/stream-ciphers/issues/219)
+
+# ARM optimizations
+
+Students interested in learning more about the ARM CPU architecture who want to get "close to the metal" may be interested in doing work to add hardware acceleration to a cryptographic algorithm.
+
+We will provide an ARM development environment to use for testing, either as a cloud instance or physical hardware.
+
+Here are some of our open issues about adding ARM acceleration to select cryptographic algorithms:
+
+- [Advanced Encryption Standard (AES)](https://github.com/RustCrypto/block-ciphers/issues/10)
+- [POLYVAL/GHASH universal hash functions](https://github.com/RustCrypto/universal-hashes/issues/88)
